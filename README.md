@@ -3,7 +3,7 @@
 **Layout-aware PDF document AI for .NET — fully local, no Python sidecar, no cloud APIs.**
 
 [![NuGet](https://img.shields.io/nuget/v/Foliant.Pipeline.svg)](https://www.nuget.org/packages/Foliant.Pipeline)
-[![CI](https://github.com/Nerttiyana-Technologies/Foliant/actions/workflows/ci.yml/badge.svg)](https://github.com/Nerttiyana-Technologies/Foliant/actions/workflows/ci.yml)
+[![CI](https://github.com/Nertti-Technologies/Foliant/actions/workflows/ci.yml/badge.svg)](https://github.com/Nertti-Technologies/Foliant/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 > **Why this isn’t another PDF parser**
@@ -107,7 +107,7 @@ dotnet add package Foliant.Pipeline
 Or run the sample against any PDF:
 
 ```bash
-git clone https://github.com/Nerttiyana-Technologies/Foliant.git
+git clone https://github.com/Nertti-Technologies/Foliant.git
 cd Foliant
 dotnet run -c Release --project samples/Foliant.Sample.Console -- path/to/document.pdf
 # → sample-out/document.md + sample-out/document.json
@@ -572,6 +572,11 @@ only — it grants no rights over your input documents or third-party datasets. 
 (including its optional local harvesters) to build training data, ensure your sources permit your
 intended use, and keep their provenance and licenses on record. The harvesters are local-only and
 tag each record with a provenance label to help you do this; the decision remains yours.
+
+## From the maker of Agni
+
+[Agni](https://github.com/isureshsubramanian/Agni) is a programming language for .NET that catches bugs your tests can
+miss. It is new, and feedback is welcome.
 
 ## License
 
