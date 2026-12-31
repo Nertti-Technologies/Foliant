@@ -573,6 +573,11 @@ only — it grants no rights over your input documents or third-party datasets. 
 intended use, and keep their provenance and licenses on record. The harvesters are local-only and
 tag each record with a provenance label to help you do this; the decision remains yours.
 
+## From the maker of Agni
+
+[Agni](https://github.com/isureshsubramanian/Agni) is a programming language for .NET that catches bugs your tests can
+miss. It is new, and feedback is welcome.
+
 ## License
 
 [Apache 2.0](LICENSE)
